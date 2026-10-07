@@ -17,6 +17,10 @@
       "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
       "src": "https://github.com/stevearc/conform.nvim"
     },
+    "export-colorscheme.nvim": {
+      "rev": "805bc285c9ba0e6da5c7c08fc89734f19d72e473",
+      "src": "https://github.com/jpe90/export-colorscheme.nvim"
+    },
     "fidget.nvim": {
       "rev": "6f793b2bcd2d35e201c09520f698bb763220908a",
       "src": "https://github.com/j-hui/fidget.nvim"

@@ -11,8 +11,8 @@ require("conform").setup({
 	format_on_save = function(bufnr)
 		local enabled_filetypes = {
 			lua = true,
-			javascript = true,
-			typescript = true,
+			-- javascript = true,
+			-- typescript = true,
 			html = true,
 			json = true,
 			jsonc = true,
@@ -31,8 +31,8 @@ require("conform").setup({
 		lua = { "stylua" },
 		zig = { "zigfmt" },
 		kotlin = { "ktlint" },
-		javascript = { "biome" },
-		typescript = { "biome" },
+		-- javascript = { "biome" },
+		-- typescript = { "biome" },
 		html = { "biome" },
 		json = { "biome" },
 		jsonc = { "biome" },

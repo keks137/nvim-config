@@ -9,4 +9,5 @@ end
 vim.pack.add({ "https://github.com/norcalli/nvim-colorizer.lua" })
 require("colorizer").setup()
 vim.pack.add({ "https://github.com/folke/todo-comments.nvim" })
+vim.pack.add({ "https://github.com/jpe90/export-colorscheme.nvim" })
 require("todo-comments").setup({ signs = false })

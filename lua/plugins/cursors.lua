@@ -25,6 +25,7 @@ map(
 )
 
 map({ "n", "x" }, "<C-n>", "<Cmd>MultipleCursorsAddJumpNextMatch<CR>", { desc = "Add cursor and jump to next cword" })
+map({ "n", "x" }, "<C-p>", "<Cmd>MultipleCursorsAddJumpPrevMatch<CR>", { desc = "Add cursor and jump to prev cword" })
 map({ "n", "x" }, "<C-d>", "<Cmd>MultipleCursorsAddJumpNextMatch<CR>", { desc = "Add cursor and jump to next cword" })
 -- map({ "n", "x" }, "<C-d>", "<Cmd>MultipleCursorsJumpNextMatch<CR>", { desc = "Jump to next cword" })
 
