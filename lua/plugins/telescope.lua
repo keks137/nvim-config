@@ -9,7 +9,7 @@ if vim.g.have_nerd_font then
 	table.insert(telescope_deps, "https://github.com/nvim-tree/nvim-web-devicons")
 end
 
-table.insert(telescope_deps, { src = "https://github.com/nvim-telescope/telescope.nvim", version = "0.1.x" })
+table.insert(telescope_deps, { src = "https://github.com/nvim-telescope/telescope.nvim", version = "next" })
 
 vim.pack.add(telescope_deps)
 
